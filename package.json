@@ -12,7 +12,8 @@
     "typecheck": "vue-tsc --noEmit || tsc --noEmit",
     "audit:links": "node scripts/audit-site.mjs",
     "audit:articles": "node scripts/audit-articles.mjs",
-    "audit": "node scripts/audit-site.mjs && node scripts/audit-articles.mjs"
+    "audit": "node scripts/audit-site.mjs && node scripts/audit-articles.mjs",
+    "indexnow:submit": "node scripts/submit-indexnow.mjs"
   },
   "devDependencies": {
     "pagefind": "^1.3.0",
