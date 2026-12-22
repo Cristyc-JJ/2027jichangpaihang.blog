@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# VitePress build artifacts & cache
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

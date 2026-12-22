@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" fill="none" role="img" aria-label="机场排行研究所">
+  <defs>
+    <linearGradient id="mbg" x1="6" y1="6" x2="62" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="100%" stop-color="#DECAB4"/>
+    </linearGradient>
+    <linearGradient id="mring" x1="14" y1="12" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CFAF8F"/>
+      <stop offset="100%" stop-color="#9A7D61"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="60" height="60" rx="20" fill="url(#mbg)"/>
+  <rect x="7.5" y="7.5" width="57" height="57" rx="18.5" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.85"/>
+  <circle cx="36" cy="36" r="21" fill="url(#mring)"/>
+  <circle cx="36" cy="36" r="16.5" fill="#FCFBF8"/>
+  <rect x="24" y="34" width="6.5" height="12" rx="3.25" fill="#DCD8EA"/>
+  <rect x="32.75" y="25" width="6.5" height="21" rx="3.25" fill="#E8B58A"/>
+  <rect x="41.5" y="37" width="6.5" height="9" rx="3.25" fill="#B9D9C9"/>
+  <circle cx="55" cy="17" r="4" fill="#E8B58A"/>
+  <text x="80" y="35" fill="#37342F" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="22" font-weight="800" letter-spacing="0.5">机场排行研究所</text>
+  <text x="81" y="54" fill="#8B877F" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.1">2027 · CLAY RANK LAB</text>
+</svg>

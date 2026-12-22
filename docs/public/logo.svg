@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none" role="img" aria-label="机场排行研究所 立体粘土奖牌 Logo">
+  <defs>
+    <radialGradient id="clayBg" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#EFE8DD"/>
+      <stop offset="100%" stop-color="#D7C3AD"/>
+    </radialGradient>
+    <linearGradient id="medalRing" x1="18" y1="14" x2="102" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9BC9E"/>
+      <stop offset="50%" stop-color="#B99B7D"/>
+      <stop offset="100%" stop-color="#8F7358"/>
+    </linearGradient>
+    <linearGradient id="innerClay" x1="30" y1="24" x2="90" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2ECE2"/>
+    </linearGradient>
+    <filter id="softDrop" x="-16%" y="-12%" width="132%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#8F7358" flood-opacity="0.26"/>
+    </filter>
+    <filter id="barLift" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#5B4A3A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <!-- Outer soft rounded clay badge -->
+  <rect x="8" y="8" width="104" height="104" rx="34" fill="url(#clayBg)" filter="url(#softDrop)"/>
+  <rect x="10" y="10" width="100" height="100" rx="32" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.82"/>
+  <!-- Soft floating top-right accent dot -->
+  <circle cx="94" cy="28" r="7" fill="#E8B58A"/>
+  <circle cx="92" cy="26" r="2.6" fill="#FFF7EE" fill-opacity="0.85"/>
+  <!-- Central clay medal ring -->
+  <circle cx="60" cy="60" r="36" fill="url(#medalRing)"/>
+  <circle cx="60" cy="60" r="29" fill="url(#innerClay)"/>
+  <path d="M36 48C40 37 50 32 61 32C70 32 78 36 83 43" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity="0.8"/>
+  <!-- 3D rounded ranking podium bars (2 - 1 - 3) -->
+  <g filter="url(#barLift)">
+    <!-- #2 -->
+    <rect x="39" y="57" width="11" height="20" rx="5.5" fill="#DCD8EA"/>
+    <rect x="41.5" y="59" width="3.2" height="10" rx="1.6" fill="#FFFFFF" fill-opacity="0.72"/>
+    <!-- #1 -->
+    <rect x="54.5" y="42" width="11" height="35" rx="5.5" fill="#E8B58A"/>
+    <rect x="57" y="44.5" width="3.2" height="16" rx="1.6" fill="#FFF9F2" fill-opacity="0.78"/>
+    <!-- #3 -->
+    <rect x="70" y="63" width="11" height="14" rx="5.5" fill="#B9D9C9"/>
+    <rect x="72.5" y="65" width="3.2" height="6" rx="1.6" fill="#FFFFFF" fill-opacity="0.72"/>
+  </g>
+  <!-- Top tiny #1 star dot -->
+  <circle cx="60" cy="36" r="3.2" fill="#B99B7D"/>
+</svg>
