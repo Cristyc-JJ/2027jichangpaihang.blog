@@ -1,5 +1,6 @@
 ﻿<script setup lang="ts">
 import { computed, ref } from 'vue'
+import { handleBrandRegisterClick } from '../../data/brands'
 import { RANKING_CATEGORIES } from '../../data/rankings'
 import BrandRankCard from './BrandRankCard.vue'
 import HexRadarChart from './HexRadarChart.vue'
@@ -135,7 +136,14 @@ const restList = computed(() => filteredBrands.value.slice(3))
               <div><small>优惠码</small><strong><code>{{ b.couponCode }}</code></strong></div>
             </div>
             <div class="rb-r-actions">
-              <a :href="b.registerUrl" target="_blank" :rel="b.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'" class="clay-btn clay-btn-primary">官方注册 ↗</a>
+              <a
+                :href="b.registerUrl"
+                target="_blank"
+                :rel="b.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'"
+                class="clay-btn clay-btn-primary"
+                @click="handleBrandRegisterClick($event, b)"
+                @auxclick="handleBrandRegisterClick($event, b)"
+              >官方注册 ↗</a>
               <a :href="`/brands/${b.slug}/`" class="clay-btn clay-btn-secondary">完整档案</a>
             </div>
           </div>
@@ -174,7 +182,14 @@ const restList = computed(() => filteredBrands.value.slice(3))
 
             <div class="rb-row-actions">
               <a :href="`/brands/${b.slug}/`" class="clay-btn clay-btn-secondary">查看档案</a>
-              <a :href="b.registerUrl" target="_blank" :rel="b.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'" class="clay-btn clay-btn-primary">官方注册 ↗</a>
+              <a
+                :href="b.registerUrl"
+                target="_blank"
+                :rel="b.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'"
+                class="clay-btn clay-btn-primary"
+                @click="handleBrandRegisterClick($event, b)"
+                @auxclick="handleBrandRegisterClick($event, b)"
+              >官方注册 ↗</a>
             </div>
           </div>
 

@@ -5,6 +5,7 @@ import {
   RADAR_DIMENSION_META,
   SITE_UPDATED_AT,
   getVerifiedAverageScore,
+  handleBrandRegisterClick,
   type RadarDimensionKey
 } from '../../data/brands'
 import { CLIENTS } from '../../data/clients'
@@ -181,7 +182,14 @@ const articleIndex = [
               <p class="v2-champ-disclosure">{{ champion.disclosure }}</p>
 
               <div class="v2-champ-actions">
-                <a :href="champion.registerUrl" target="_blank" rel="sponsored noopener noreferrer" class="clay-btn clay-btn-orange">
+                <a
+                  :href="champion.registerUrl"
+                  target="_blank"
+                  rel="sponsored noopener noreferrer"
+                  class="clay-btn clay-btn-orange"
+                  @click="handleBrandRegisterClick($event, champion)"
+                  @auxclick="handleBrandRegisterClick($event, champion)"
+                >
                   前往边缘节点官方注册 ↗
                 </a>
                 <a :href="`/brands/${champion.slug}/`" class="clay-btn clay-btn-secondary">
@@ -219,7 +227,14 @@ const articleIndex = [
             </div>
             <div class="v2-runner-cta">
               <a :href="`/brands/${b.slug}/`" class="clay-btn clay-btn-primary">品牌档案</a>
-              <a :href="b.registerUrl" target="_blank" rel="nofollow noopener noreferrer" class="v2-inline-reg">注册 ↗</a>
+              <a
+                :href="b.registerUrl"
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                class="v2-inline-reg"
+                @click="handleBrandRegisterClick($event, b)"
+                @auxclick="handleBrandRegisterClick($event, b)"
+              >注册 ↗</a>
             </div>
           </article>
         </div>
@@ -477,7 +492,14 @@ const articleIndex = [
             </dl>
             <div class="v2-dc-actions">
               <a :href="`/brands/${coverBrand.slug}/`" class="clay-btn clay-btn-primary">打开完整评测档案</a>
-              <a :href="coverBrand.registerUrl" target="_blank" :rel="coverBrand.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'" class="v2-text-link">官方注册 ↗</a>
+              <a
+                :href="coverBrand.registerUrl"
+                target="_blank"
+                :rel="coverBrand.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'"
+                class="v2-text-link"
+                @click="handleBrandRegisterClick($event, coverBrand)"
+                @auxclick="handleBrandRegisterClick($event, coverBrand)"
+              >官方注册 ↗</a>
             </div>
           </div>
 

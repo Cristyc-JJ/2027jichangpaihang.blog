@@ -1,5 +1,5 @@
 ﻿<script setup lang="ts">
-import { BRANDS } from '../../data/brands'
+import { BRANDS, handleBrandRegisterClick } from '../../data/brands'
 import HexRadarChart from './HexRadarChart.vue'
 import TierBadge from './TierBadge.vue'
 
@@ -54,7 +54,14 @@ const edge = BRANDS[0]
         </div>
 
         <div class="sponsor-actions">
-          <a :href="edge.registerUrl" target="_blank" rel="sponsored noopener noreferrer" class="clay-btn clay-btn-orange">
+          <a
+            :href="edge.registerUrl"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            class="clay-btn clay-btn-orange"
+            @click="handleBrandRegisterClick($event, edge)"
+            @auxclick="handleBrandRegisterClick($event, edge)"
+          >
             前往边缘节点官方注册 ↗
           </a>
           <a :href="`/brands/${edge.slug}/`" class="clay-btn clay-btn-secondary">

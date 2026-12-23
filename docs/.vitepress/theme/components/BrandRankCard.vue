@@ -1,5 +1,5 @@
 ﻿<script setup lang="ts">
-import type { BrandRecord } from '../../data/brands'
+import { handleBrandRegisterClick, type BrandRecord } from '../../data/brands'
 import HexRadarChart from './HexRadarChart.vue'
 import TierBadge from './TierBadge.vue'
 
@@ -73,6 +73,8 @@ defineProps<{
             :rel="brand.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'"
             class="clay-btn"
             :class="brand.isPrimarySponsor ? 'clay-btn-orange' : 'clay-btn-primary'"
+            @click="handleBrandRegisterClick($event, brand)"
+            @auxclick="handleBrandRegisterClick($event, brand)"
           >
             官方注册入口 ↗
           </a>

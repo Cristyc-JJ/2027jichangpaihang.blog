@@ -1,6 +1,6 @@
 ﻿<script setup lang="ts">
 import { computed } from 'vue'
-import { BRANDS, getBrandBySlug } from '../../data/brands'
+import { BRANDS, getBrandBySlug, handleBrandRegisterClick } from '../../data/brands'
 import HexRadarChart from './HexRadarChart.vue'
 import TierBadge from './TierBadge.vue'
 
@@ -44,6 +44,8 @@ const layoutMode = computed<'champion' | 'verified' | 'audit'>(() => {
               :rel="brand.isPrimarySponsor ? 'sponsored noopener noreferrer' : 'nofollow noopener noreferrer'"
               class="clay-btn"
               :class="brand.isPrimarySponsor ? 'clay-btn-orange' : 'clay-btn-primary'"
+              @click="handleBrandRegisterClick($event, brand)"
+              @auxclick="handleBrandRegisterClick($event, brand)"
             >
               前往{{ brand.name }}官方注册 ↗
             </a>

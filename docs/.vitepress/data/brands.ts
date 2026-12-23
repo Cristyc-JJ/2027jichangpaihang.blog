@@ -37,6 +37,7 @@ export interface BrandRecord {
   isPrimarySponsor?: boolean
   disclosure?: string
   registerUrl: string
+  registerUrls?: string[]
   summary: string
   monthlyPriceLabel: string
   monthlyPriceValue: number
@@ -113,7 +114,12 @@ export const BRANDS: BrandRecord[] = [
     tier: 'S',
     isPrimarySponsor: true,
     disclosure: '商业合作披露：边缘节点为本站唯一重点推广品牌，包含联盟注册链接。客观资料分数依据公开字段与核验规则计算，商业合作不参与客观评分。',
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrl: 'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    ],
     summary: '全线 IPLC 专线架构、1x 倍率说明清晰，并提供限时月付体验档与年付折算方案，适合注重透明规则的新手与多设备日常用户。',
     monthlyPriceLabel: '¥15/月（限时体验月付）',
     monthlyPriceValue: 15,
@@ -746,4 +752,17 @@ export function getVerifiedAverageScore(brand: BrandRecord): number | null {
 
 export function getVerifiedDimensionCount(brand: BrandRecord): number {
   return brand.radar.filter((d) => typeof d.score === 'number').length
+}
+
+export function handleBrandRegisterClick(
+  event: MouseEvent,
+  brand: Pick<BrandRecord, 'registerUrl' | 'registerUrls'>
+): void {
+  if (event.type === 'auxclick' && event.button !== 1) return
+  const pool = brand.registerUrls?.filter(Boolean)
+  if (!pool || pool.length <= 1) return
+  const anchor = event.currentTarget as HTMLAnchorElement | null
+  if (anchor && 'href' in anchor) {
+    anchor.href = pool[Math.floor(Math.random() * pool.length)]
+  }
 }
